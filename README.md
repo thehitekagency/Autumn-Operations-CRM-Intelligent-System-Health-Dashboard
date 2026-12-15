@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 🍂 Autumn — Operations CRM & Intelligent System Health Dashboard
+# Autumn: Operations CRM & Intelligent System Health Dashboard
 
 ### Redefining workflow health through tactile data heatmaps and micro-interactive operational intelligence.
 
@@ -13,34 +13,34 @@
 
 ---
 
-## ✨ Overview
+## Overview
 
 **Autumn** is an operations CRM designed to simplify complex automated pipelines, execution metrics, and system health monitoring through an intuitive, data-driven workspace.
 
 From low-fidelity spatial wireframes to high-precision web architecture, I designed and developed Autumn to make operational diagnostics more accessible and actionable. Replacing conventional static charting with dynamic matrix heatmaps, layered execution curves, and stacked latency indicators, the platform helps users identify failure thresholds, inspect bot activity, and understand workflow performance at a glance.
 
-With fluid hover interactions, stateful diagnostic modals, and modular system health trackers, Autumn combines technical precision with a warm, frictionless interface that makes troubleshooting feel intuitive rather than overwhelming.
+With fluid hover interactions, stateful diagnostic modals, and modular system health trackers, Autumn combines technical precision with a warm, simple interface that makes troubleshooting feel intuitive rather than overwhelming.
 
 ---
 
-## 💼 Why Teams (and Clients) Love This
+## Why Teams (and Clients) Love This
 
-- 🔥 **Interactive Matrix Heatmaps** — Visualize workflow activity and operational patterns through dynamic, easy-to-scan data matrices
-- 📈 **Layered Execution Curves** — Understand execution behavior and pipeline performance through layered data visualizations
-- ⚡ **Stacked Latency Indicators** — Surface latency patterns and performance bottlenecks within a structured dashboard
-- 🚨 **Failure Threshold Visibility** — Identify operational warning points and potential failure conditions at a glance
-- 🤖 **Bot Activity Monitoring** — Inspect automated activity to better understand pipeline execution and system behavior
-- 🖱️ **Fluid Hover Inspections** — Reveal contextual data through responsive hover interactions without cluttering the interface
-- 🔍 **Stateful Modal Diagnostics** — Explore detailed diagnostic information through interactive modal workflows
-- 🩺 **Modular System Health Trackers** — Organize operational status and health indicators into reusable dashboard components
-- 🧩 **Component-Driven Architecture** — Build a structured, maintainable interface through clean component logic
-- 🎨 **Warm, Frictionless UI** — Balance technical data density with approachable visual styling and clear information hierarchy
-- 🛠️ **Wireframe-to-Code Execution** — Translate low-fidelity spatial concepts into a refined, functional web experience
-- 🎯 **Actionable Operational Intelligence** — Make complex execution metrics easier to interpret, helping teams investigate issues more efficiently
+- **Interactive Matrix Heatmaps**: Visualize workflow activity and operational patterns through dynamic, easy-to-scan data matrices
+- **Layered Execution Curves**: Understand execution behavior and pipeline performance through layered data visualizations
+- **Stacked Latency Indicators**: Surface latency patterns and performance bottlenecks within a structured dashboard
+- **Failure Threshold Visibility**: Identify operational warning points and potential failure conditions at a glance
+- **Bot Activity Monitoring**: Inspect automated activity to better understand pipeline execution and system behavior
+- **Fluid Hover Inspections**: Reveal contextual data through responsive hover interactions without cluttering the interface
+- **Stateful Modal Diagnostics**: Explore detailed diagnostic information through interactive modal workflows
+- **Modular System Health Trackers**: Organize operational status and health indicators into reusable dashboard components
+- **Component-Driven Architecture**: Build a structured, maintainable interface through clean component logic
+- **Warm, Frictionless UI**: Balance technical data density with approachable visual styling and clear information hierarchy
+- **Wireframe-to-Code Execution**: Translate low-fidelity spatial concepts into a refined, functional web experience
+- **Actionable Operational Intelligence**: Make complex execution metrics easier to interpret, helping teams investigate issues more efficiently
 
 ---
 
-## 🧱 How It Works
+## How It Works
 
 | Feature | Experience |
 |---|---|
@@ -54,9 +54,9 @@ With fluid hover interactions, stateful diagnostic modals, and modular system he
 
 ---
 
-## 🛠️ Design & Tech Stack
+## Design & Tech Stack
 
-**Product:** Autumn CRM — operations analytics and automated workflow diagnostics platform
+**Product:** Autumn CRM: operations analytics and automated workflow diagnostics platform
 
 **Design:** Low-fidelity spatial wireframes, high-precision interface architecture, warm visual styling, and data-focused information hierarchy
 
@@ -72,7 +72,7 @@ This design and development approach transforms complex system data into a **cle
 
 ---
 
-## 🎯 Who This Is For
+## Who This Is For
 
 - Operations teams managing complex automated workflows and execution pipelines
 - SaaS businesses monitoring system performance and operational health
@@ -82,28 +82,28 @@ This design and development approach transforms complex system data into a **cle
 
 ---
 
-## 🤝 Let's Build Yours
+## Let's Build Yours
 
 Autumn showcases how thoughtful UI/UX design and clean web architecture can turn complex operational data into an intuitive diagnostic workspace.
 
-If you're building an operations CRM, workflow analytics platform, automation dashboard, or system monitoring tool, I can help bring your vision to life — from wireframes and information architecture to polished interfaces and interactive web development.
+If you're building an operations CRM, workflow analytics platform, automation dashboard, or system monitoring tool, I can help bring your vision to life: from wireframes and information architecture to polished interfaces and interactive web development.
 
 ---
 
-## 👨‍💻 About the Developer
+## ‍ About the Developer
 
-**Haseeb P.** — Mobile App Developer | iOS & Android | UI/UX Designer | Flutter, React
+**Haseeb P.**: Mobile App Developer | iOS & Android | UI/UX Designer | Flutter, React
 
-I help founders and businesses turn complex ideas into seamless, scalable digital products — without wasting time or money on poor execution.
+I help founders and businesses turn complex ideas into smooth, scalable digital products: without wasting time or money on poor execution.
 
 **Why Work With Me?**
 
-- 🏆 **10+ Years of Experience** leading UI/UX design & product development
-- 📱 **2M+ Users** interacting with mobile/web apps I've designed & built
-- 🔁 **End-to-End Delivery** — from wireframes & Figma design systems to high-fidelity prototypes and cross-platform mobile development
-- ⚙️ **Core Services:** Mobile & Web UI/UX, Design Systems, App Development, Product Strategy (MVP scoping & roadmaps)
-- 🧰 **Tools & Tech:** Figma, Adobe CS, Flutter, React Native, Node.js, Design Systems
+- **10+ Years of Experience** leading UI/UX design & product development
+- **2M+ Users** interacting with mobile/web apps I've designed & built
+- **End-to-End Delivery**: from wireframes & Figma design systems to high-fidelity prototypes and cross-platform mobile development
+- **Core Services:** Mobile & Web UI/UX, Design Systems, App Development, Product Strategy (MVP scoping & roadmaps)
+- **Tools & Tech:** Figma, Adobe CS, Flutter, React Native, Node.js, Design Systems
 
-📧 **Email:** ha33267@gmail.com
+ **Email:** ha33267@gmail.com
 
-> 💬 Have an app idea, design prototype, or platform ready to bring to life? Let's talk.
+> Have an app idea, design prototype, or platform ready to bring to life? Let's talk.
